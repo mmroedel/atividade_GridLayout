@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout atv 2</title>
+<style>
+    *{
+        font-family:Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 25pt;
+    }
+    body{
+        display: grid;
+        gap: 20px;
+        grid-template-columns: auto auto auto auto;
+        text-align: start;
+        line-height: 100px;
+        height: 100%;
+    }
+    header{
+        grid-column: 1/6;
+        background-color: rgb(233, 103, 103);
+        height: 100px;
+        padding-left: 20px;
+    }
+    main{
+        grid-column: 1/6;
+        background-color: rgb(70, 224, 191);
+        height: 400px;
+        padding-left: 20px;
+    }
+    footer{
+        grid-template-rows: auto auto auto;
+        display: grid;
+        gap: 20px;
+        grid-column: 1/6;
+    }
+    .F1{
+        background-color: rgb(144, 227, 238);
+        text-align: center;
+        height: 200px;
+        padding-top: 40px;
+        padding-left: 20px;
+        grid-column: 1/2;
+    }
+    .F2{
+        background-color: rgb(144, 227, 238);
+        text-align: center;
+        height: 200px;
+        padding-top: 40px;
+        padding-left: 20px;
+        grid-column: 2/3;
+    }
+    .F3{
+        background-color: rgb(144, 227, 238);
+        text-align: center;
+        height: 200px;
+        padding-top: 40px;
+        padding-left: 20px;
+        grid-column: 3/3;
+    }
+
+</style>
+</head>
+<body>
+    <header>Header</header>
+    <main>Main</main>
+    <footer>
+        <div class="F1">Footer 1</div>
+        <div class="F2">Footer 2</div>
+        <div class="F3">Footer 3</div>
+    </footer>
+
+</body>
+</html>
